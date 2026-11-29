@@ -84,7 +84,7 @@ const shot = (id, i = 0) => (SHOTS[id] ? M + SHOTS[id][i] : undefined);
 /* ---------- nav ---------- */
 function Nav() {
   const [open, setOpen] = useState(false);
-  const links = [['#week', 'Why Rooted'], ['#features', 'Features'], ['#how', 'How it works'], ['#pricing', 'Pricing']];
+  const links = [['#believe', 'Why Rooted'], ['#week', 'Your week'], ['#features', 'Features'], ['#pricing', 'Pricing']];
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     return () => { document.body.style.overflow = ''; };
@@ -128,34 +128,32 @@ function Nav() {
   );
 }
 
-/* ---------- hero ---------- */
+/* ---------- hero: the why ---------- */
 function Hero() {
   return (
     <header className="ps-hero ps-grain">
-      <Duo src={PHOTO.worshipWoman} className="ps-hero-bg" alt="" />
+      <Duo src={PHOTO.writing} className="ps-hero-bg" alt="" pos="60% 30%" />
       <div className="ps-hero-bg-fade" />
       <div className="ps-shell ps-hero-in">
         <div className="ps-hero-copy">
-          <Reveal><div className="ps-hero-kicker ps-caps"><span className="bar" />Bible study, prayer and sermon notes</div></Reveal>
+          <Reveal><div className="ps-hero-kicker ps-caps"><span className="bar" />For the days between Sundays</div></Reveal>
           <Reveal delay={0.08}>
-            <h1 className="ps-display">Sunday fills<br /><span className="pe">you up.</span></h1>
+            <h1 className="ps-display ps-hero-why">Faith was never<br />meant to be a<br /><span className="pe">Sunday event.</span></h1>
           </Reveal>
-          <Reveal delay={0.16}><div className="ps-hero-strip ps-block">Then Monday happens.</div></Reveal>
-          <Reveal delay={0.24}><p className="ps-hero-script ps-script">Stay rooted all week.</p></Reveal>
-          <Reveal delay={0.3}>
-            <p className="ps-p ps-hero-lede">Rooted keeps the word with you after the service ends: your sermon notes, your Bible, your devotions, your prayers and your people, in one app.</p>
+          <Reveal delay={0.18}>
+            <p className="ps-p ps-hero-lede">We believe the word you heard on Sunday should still be shaping you on Wednesday. Rooted keeps you close to God all week.</p>
             <Stores />
             <ul className="ps-trust">{TRUST.map((t) => <li key={t}>{t}</li>)}</ul>
           </Reveal>
         </div>
         <Reveal delay={0.2} className="ps-hero-art">
-          <div className="sticker"><span>Faith<br />past<br />Sunday</span></div>
+          <div className="sticker"><span>Stay<br />rooted<br />all week</span></div>
           <div style={{ position: 'relative' }}>
             <Phone src={shot('spiritscript', 0)} alt="SpiritScript sermon summary in Rooted" />
           </div>
           <figure className="ps-pola" style={{ margin: 0 }}>
-            <Duo src={PHOTO.notes} alt="A man writing sermon notes in his Bible" />
-            <figcaption>Monday notes, sorted.</figcaption>
+            <Duo src={PHOTO.notes} alt="A man reading his Bible at his desk on a weekday" />
+            <figcaption>Tuesday, 7:40 a.m.</figcaption>
           </figure>
         </Reveal>
       </div>
@@ -163,36 +161,75 @@ function Hero() {
   );
 }
 
-/* ---------- the week ---------- */
-const DAYS = [
-  { d: 'Sun', small: 'the service', photo: PHOTO.group, cap: 'The word hits. You feel it.', pos: '50% 30%' },
-  { d: 'Mon', small: 'the morning after', photo: PHOTO.notes, cap: 'Wait... what was point three?' },
-  { d: 'Wed', small: 'the midweek dip', photo: PHOTO.journal, cap: 'Feeling far. Busy. Tired.', pos: '50% 35%' },
+/* ---------- what we believe ---------- */
+const BELIEFS = [
+  'Your walk with God deserves more than one good hour a week.',
+  "The word you hear on Sunday should still be shaping you on Wednesday.",
+  'No one should have to do faith alone.',
 ];
-function Week() {
+function Believe() {
   return (
-    <section id="week" className="ps-week ps-paper">
-      <div className="ps-shell">
-        <Reveal>
-          <div className="ps-caps" style={{ color: 'var(--rust)' }}>Why Rooted</div>
-          <h2 className="ps-display" style={{ marginTop: 14 }}>Faith that lasts<br /><span className="ru">past Sunday.</span></h2>
-          <p className="ps-p ps-week-sub">Most of us feel close to God on Sunday and drift by Wednesday. Not because we don't care, but because life gets loud. Sound familiar?</p>
+    <section id="believe" className="ps-believe ps-paper ps-grain">
+      <div className="ps-shell ps-believe-in">
+        <Reveal className="ps-believe-head">
+          <div className="ps-caps" style={{ color: 'var(--rust)' }}>What we believe</div>
+          <h2 className="ps-display" style={{ marginTop: 14 }}>Sunday fills you up.<br /><span className="ru">Then Monday happens.</span></h2>
+          <p className="ps-believe-story">The sermon that moved you is gone by Tuesday. The Bible plan stalls by week two. The prayer you promised to pray gets buried in a group chat. Not because you don't love God, but because life is loud.</p>
         </Reveal>
-        <div className="ps-week-grid">
-          {DAYS.map((x, i) => (
-            <Reveal key={x.d} delay={i * 0.08} className="ps-day">
-              <div className="label">{x.d}<small>{x.small}</small></div>
-              <figure className="ps-pola" style={{ margin: 0 }}>
-                <Duo src={x.photo} pos={x.pos} alt="" style={i === 1 ? { '--duo': '#8A4A2C', '--duo-a': .6 } : undefined} />
-                <figcaption>{x.cap}</figcaption>
-              </figure>
+        <ol className="ps-believe-list">
+          {BELIEFS.map((t, i) => (
+            <Reveal as="li" key={t} delay={0.08 * i}>
+              <span className="n">We believe</span>
+              <span className="t">{t}</span>
             </Reveal>
           ))}
-        </div>
-        <Reveal className="ps-week-end">
-          <div className="big">That's where Rooted lives.</div>
-          <p>Monday through Saturday. Record the sermon, open the Bible, pray, journal and play, with the people who keep you going.</p>
+        </ol>
+        <Reveal className="ps-believe-end">
+          <p>So we built a place for the days between Sundays. <em>It happens to be an app. It's called Rooted.</em></p>
         </Reveal>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- how: a week with Rooted ---------- */
+const WEEK = [
+  { d: 'Sunday', m: 'Hit record. Keep the whole sermon.', f: 'SpiritScript', photo: PHOTO.group, pos: '50% 35%' },
+  { d: 'Monday', m: 'The summary and every verse are waiting.', f: 'SpiritScript', photo: PHOTO.notes },
+  { d: 'Tuesday', m: 'Listen on the drive to work.', f: 'BibleWell', photo: PHOTO.coffee },
+  { d: 'Wednesday', m: 'Fifteen minutes for the midweek dip.', f: 'DevoDesk', photo: PHOTO.womenCouch, pos: '50% 30%' },
+  { d: 'Thursday', m: 'Bible trivia with your friends.', f: 'Bible Playzone', photo: PHOTO.discuss },
+  { d: 'Friday', m: 'Pray for someone. Write what God did.', f: 'Upper Room, SoulNotes', photo: PHOTO.prayer },
+  { d: 'Saturday', m: 'Catch up with your church people.', f: 'The Gathering Place', photo: PHOTO.friends },
+];
+function WeekWithRooted() {
+  return (
+    <section id="week" className="ps-wk ps-grain">
+      <div className="ps-shell">
+        <Reveal>
+          <div className="ps-caps" style={{ color: 'var(--peach)' }}>How Rooted keeps you rooted</div>
+          <h2 className="ps-display" style={{ marginTop: 14 }}>A place for the days<br /><span className="pe">between Sundays.</span></h2>
+        </Reveal>
+        <div className="ps-wk-grid">
+          {WEEK.map((x, i) => (
+            <Reveal key={x.d} delay={0.05 * (i % 4)} className="ps-wk-card">
+              <div className="ph"><Duo src={x.photo} pos={x.pos} alt="" style={i % 2 ? { '--duo': '#8A4A2C', '--duo-a': .55 } : undefined} /></div>
+              <div className="body">
+                <div className="d">{x.d}</div>
+                <p className="m">{x.m}</p>
+                <span className="f">{x.f}</span>
+              </div>
+            </Reveal>
+          ))}
+          <Reveal delay={0.15} className="ps-wk-card end">
+            <div className="body">
+              <p className="ps-script" style={{ fontSize: 34, color: 'var(--peach)', lineHeight: 1.1, margin: 0 }}>Then Sunday comes again,</p>
+              <p className="m" style={{ marginTop: 10 }}>and you walk in already full.</p>
+              <a href="#download" className="ps-btn peach" style={{ marginTop: 18 }}>Get Rooted</a>
+            </div>
+          </Reveal>
+        </div>
+        <div className="ps-wk-hint">Swipe through the week</div>
       </div>
     </section>
   );
@@ -200,25 +237,25 @@ function Week() {
 
 /* ---------- features ---------- */
 const FEATURES = [
-  { id: 'spiritscript', name: 'SpiritScript', tag: 'Keep the sermon', photo: PHOTO.discuss, note: 'Every verse he mentioned, saved.',
+  { id: 'spiritscript', name: 'SpiritScript', tag: "Sunday's word, still with you on Wednesday", photo: PHOTO.discuss, note: 'Every verse he mentioned, saved.',
     d: "Record Sunday's message and Rooted turns it into notes you can keep: a summary, every scripture reference, the lines worth remembering and what to do next.",
     caps: ['Transcribes the sermon as it is preached', 'Summary and key takeaways', 'Every scripture reference found', 'A sermon library you can search'] },
-  { id: 'biblewell', name: 'BibleWell', tag: 'Understand the Word', photo: PHOTO.coffee, note: 'Tap a verse. Get it in plain words.',
+  { id: 'biblewell', name: 'BibleWell', tag: 'Scripture that fits into real life', photo: PHOTO.coffee, note: 'Tap a verse. Get it in plain words.',
     d: 'Read and listen to Scripture in a calm reader. Highlight, bookmark, and tap any verse for a plain-language explanation. Audio picks up where you stopped.',
     caps: ['Audio Bible that remembers your place', 'Highlights, notes and bookmarks', 'Verses explained in plain language'] },
-  { id: 'devodesk', name: 'DevoDesk', tag: 'A devotion for your season', photo: PHOTO.womenCouch, note: '15 minutes. Every weekday.',
+  { id: 'devodesk', name: 'DevoDesk', tag: 'Small and steady beats big and abandoned', photo: PHOTO.womenCouch, note: '15 minutes. Every weekday.',
     d: 'A guided devotion built on Observe, Interpret, Apply and planned around your week, so what you study fits what you are walking through.',
     caps: ['Weekly devotion plans', 'Guided Observe, Interpret, Apply', 'Streaks that keep you going'] },
-  { id: 'soulnotes', name: 'SoulNotes', tag: 'Your private journal', photo: PHOTO.writing, pos: '50% 25%', note: 'Look back and see what God did.',
+  { id: 'soulnotes', name: 'SoulNotes', tag: 'What God does in you is worth remembering', photo: PHOTO.writing, pos: '50% 25%', note: 'Look back and see what God did.',
     d: 'Write or speak your reflections, prayers and answered prayers. Private by default, so you can be honest.',
     caps: ['Private by default', 'Seasons and moods over time', 'Write or speak your entries'] },
-  { id: 'prayerwall', name: 'Upper Room', tag: 'Pray with purpose', photo: PHOTO.prayer, note: 'Mark it answered.',
+  { id: 'prayerwall', name: 'Upper Room', tag: 'Prayer is a conversation worth keeping', photo: PHOTO.prayer, note: 'Mark it answered.',
     d: 'Keep your prayer requests in one place, set aside quiet time with God, and mark the answers as they come.',
     caps: ['Your personal prayer list', 'Guided prayer time', 'Answered prayers to look back on'] },
-  { id: 'playzone', name: 'Bible Playzone', tag: 'Learn by playing', photo: PHOTO.family, note: 'Comment your score.',
+  { id: 'playzone', name: 'Bible Playzone', tag: 'Learning the Bible can be joyful', photo: PHOTO.family, note: 'Comment your score.',
     d: 'Bible Trivia, HolyHunt, RhemaRush and Parable Remix. Play solo, start a room with friends, or tap Open Play to play with anyone in the app.',
     caps: ['Four Scripture games', 'Live rooms with a code', 'Leaderboards and crowns'] },
-  { id: 'gathering', name: 'The Gathering Place', tag: 'Find your people', photo: PHOTO.friends, note: 'Church after church.',
+  { id: 'gathering', name: 'The Gathering Place', tag: 'Faith was never meant to be done alone', photo: PHOTO.friends, note: 'Church after church.',
     d: 'Chat with friends and groups, share verses and notes, post on the Prayer Wall, and find believers from your own church.',
     caps: ['Group chats and messages', 'Prayer Wall for the community', 'Find People from your church'] },
 ];
@@ -259,17 +296,8 @@ function Features() {
         <div className="ps-shell">
           <Reveal>
             <div className="ps-caps" style={{ color: 'var(--peach)' }}>What's inside</div>
-            <div className="ps-feat-head-grid">
-              <h2 className="ps-display" style={{ marginTop: 14 }}>Seven tools.<br /><span className="pe">One app.</span></h2>
-              <div className="ps-feat-head-side">
-                <p className="ps-p">Sermon notes, the Bible, devotions, a journal, prayer, games and your church friends. One app instead of five, built for the days between Sundays.</p>
-                <div className="ps-feat-head-stats">
-                  <div><b>7</b><span>tools</span></div>
-                  <div><b>1</b><span>app</span></div>
-                  <div><b>365</b><span>days a year</span></div>
-                </div>
-              </div>
-            </div>
+            <h2 className="ps-display" style={{ marginTop: 14 }}>Everything for<br /><span className="pe">the week ahead.</span></h2>
+            <p className="ps-p" style={{ color: 'rgba(255,255,255,.78)', maxWidth: 560, marginTop: 16 }}>Each tool exists for one reason: to keep you close to God between Sundays.</p>
             <nav className="ps-chips" aria-label="Features">
               {FEATURES.map((f) => <a key={f.id} className="ps-chip" href={`#f-${f.id}`}>{f.name}</a>)}
             </nav>
@@ -400,7 +428,8 @@ export default function PosterHome({ footer }) {
     <div className="ps">
       <Nav />
       <Hero />
-      <Week />
+      <Believe />
+      <WeekWithRooted />
       <Features />
       <Verse />
       <How />
