@@ -5917,15 +5917,12 @@
       "original_date": "2027-05-07",
       "pillar": "Faith with Friends",
       "hook": "Need prayer? You don't have to carry it alone.",
-      "kind": "carousel",
+      "kind": "graphic",
       "instagram": {
         "type": "post",
         "assets": [
           {
             "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-07/feed.jpg"
-          },
-          {
-            "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-07/story.jpg"
           }
         ]
       },
@@ -5933,9 +5930,6 @@
         "assets": [
           {
             "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-07/feed.jpg"
-          },
-          {
-            "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-07/story.jpg"
           }
         ]
       },
