@@ -36,7 +36,7 @@ const SHOTS = {
 const SOCIAL = {
   instagram: 'https://www.instagram.com/stay.rootedapp',
   tiktok: 'https://www.tiktok.com/@stay.rootedapp',
-  facebook: 'https://www.facebook.com/1469263826266437',
+  facebook: 'https://www.facebook.com/stay.rootedapp',
 };
 
 /* ---------- small pieces ---------- */
