@@ -1,5 +1,5 @@
 {
- "note": "Rooted daily posts Dec 1, 2026 to May 31, 2027. Times are America/Chicago. Buffer is the source of truth for what is queued. Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels stay image carousels on Instagram, and post as slideshow videos with a song on TikTok and Facebook (facebook field).",
+ "note": "Rooted daily posts Dec 1, 2026 to May 31, 2027. Times are America/Chicago. Buffer is the source of truth for what is queued. Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels stay image carousels on Instagram, and post as slideshow videos with a song on TikTok and Facebook (facebook field). Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels stay image carousels on Instagram, and post as slideshow videos with a song on TikTok and Facebook (facebook field).",
  "posts": [
   {
    "original_date": "2026-11-30",
@@ -5415,19 +5415,19 @@
    "original_date": "2027-04-12",
    "pillar": "We Believe",
    "hook": "Learning the Bible can be joyful.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/believe-reel.mp4"
      }
     ]
    },
@@ -5437,7 +5437,13 @@
    "caption_base": "We believe: Learning the Bible can be joyful.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"I will delight myself in thy statutes: I will not forget thy word.\" Psalm 119:16 (KJV)",
    "caption": "We believe: Learning the Bible can be joyful.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"I will delight myself in thy statutes: I will not forget thy word.\" Psalm 119:16 (KJV)\n\nDownload Rooted: link in bio.\n\n#faith #christianliving #christian #jesus #rootedapp",
    "caption_tiktok": "We believe: Learning the Bible can be joyful.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"I will delight myself in thy statutes: I will not forget thy word.\" Psalm 119:16 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Learning the Bible can be joyful.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"I will delight myself in thy statutes: I will not forget thy word.\" Psalm 119:16 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Learning the Bible can be joyful.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"I will delight myself in thy statutes: I will not forget thy word.\" Psalm 119:16 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-04-13",
@@ -5675,19 +5681,19 @@
    "original_date": "2027-04-19",
    "pillar": "We Believe",
    "hook": "Prayer is a conversation worth keeping.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-19/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-19/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-19/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-19/believe-reel.mp4"
      }
     ]
    },
@@ -5697,7 +5703,13 @@
    "caption_base": "We believe: Prayer is a conversation worth keeping.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Pray without ceasing.\" 1 Thessalonians 5:17 (KJV)",
    "caption": "We believe: Prayer is a conversation worth keeping.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Pray without ceasing.\" 1 Thessalonians 5:17 (KJV)\n\nDownload Rooted: link in bio.\n\n#faith #christianliving #christian #jesus #rootedapp",
    "caption_tiktok": "We believe: Prayer is a conversation worth keeping.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Pray without ceasing.\" 1 Thessalonians 5:17 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Prayer is a conversation worth keeping.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Pray without ceasing.\" 1 Thessalonians 5:17 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Prayer is a conversation worth keeping.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Pray without ceasing.\" 1 Thessalonians 5:17 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-19/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-04-20",
@@ -5955,19 +5967,19 @@
    "original_date": "2027-04-26",
    "pillar": "We Believe",
    "hook": "Scripture should make sense on a Tuesday morning.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/believe-reel.mp4"
      }
     ]
    },
@@ -5977,7 +5989,13 @@
    "caption_base": "We believe: Scripture should make sense on a Tuesday morning.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Thy word is a lamp unto my feet, and a light unto my path.\" Psalm 119:105 (KJV)",
    "caption": "We believe: Scripture should make sense on a Tuesday morning.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Thy word is a lamp unto my feet, and a light unto my path.\" Psalm 119:105 (KJV)\n\nDownload Rooted: link in bio.\n\n#faith #christianliving #christian #jesus #rootedapp",
    "caption_tiktok": "We believe: Scripture should make sense on a Tuesday morning.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Thy word is a lamp unto my feet, and a light unto my path.\" Psalm 119:105 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Scripture should make sense on a Tuesday morning.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Thy word is a lamp unto my feet, and a light unto my path.\" Psalm 119:105 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Scripture should make sense on a Tuesday morning.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Thy word is a lamp unto my feet, and a light unto my path.\" Psalm 119:105 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-04-27",
@@ -6235,19 +6253,19 @@
    "original_date": "2027-05-03",
    "pillar": "We Believe",
    "hook": "Your quiet time does not have to be perfect to be real.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-03/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-03/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-03/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-03/believe-reel.mp4"
      }
     ]
    },
@@ -6257,7 +6275,13 @@
    "caption_base": "We believe: Your quiet time does not have to be perfect to be real.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\" Matthew 11:28 (KJV)",
    "caption": "We believe: Your quiet time does not have to be perfect to be real.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\" Matthew 11:28 (KJV)\n\nDownload Rooted: link in bio.\n\n#faith #christianliving #christian #jesus #rootedapp",
    "caption_tiktok": "We believe: Your quiet time does not have to be perfect to be real.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\" Matthew 11:28 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Your quiet time does not have to be perfect to be real.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\" Matthew 11:28 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Your quiet time does not have to be perfect to be real.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\" Matthew 11:28 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-03/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-05-04",
@@ -6427,19 +6451,19 @@
    "original_date": "2027-05-07",
    "pillar": "Seasonal",
    "hook": "Happy Mother's Day weekend.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-09/feed.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-09/feed-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-09/feed.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-09/feed-reel.mp4"
      }
     ]
    },
@@ -6449,7 +6473,13 @@
    "queued_in_buffer": false,
    "caption_base": "We believe faith was never meant to be a Sunday event.\n\nTo every mom, grandmother and spiritual mother: you are blessed. Tag one.\n\nSave and share.",
    "caption_tiktok": "We believe faith was never meant to be a Sunday event.\n\nTo every mom, grandmother and spiritual mother: you are blessed. Tag one.\n\nSave and share.\n\n#christiantiktok #fyp #foryou #mothersday #christianmom #bibleverse #scripture #godsword #rootedapp",
-   "caption_facebook": "We believe faith was never meant to be a Sunday event.\n\nTo every mom, grandmother and spiritual mother: you are blessed. Tag one.\n\nSave and share.\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#mothersday #bibleverse #scripture #godsword #rootedapp"
+   "caption_facebook": "We believe faith was never meant to be a Sunday event.\n\nTo every mom, grandmother and spiritual mother: you are blessed. Tag one.\n\nSave and share.\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#mothersday #bibleverse #scripture #godsword #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-09/feed.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-05-10",
@@ -6509,19 +6539,19 @@
    "original_date": "2027-05-10",
    "pillar": "We Believe",
    "hook": "Faith was never meant to be a Sunday event.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/believe-reel.mp4"
      }
     ]
    },
@@ -6531,7 +6561,13 @@
    "caption_base": "We believe: Faith was never meant to be a Sunday event.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"They are new every morning: great is thy faithfulness.\" Lamentations 3:23 (KJV)",
    "caption": "We believe: Faith was never meant to be a Sunday event.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"They are new every morning: great is thy faithfulness.\" Lamentations 3:23 (KJV)\n\nDownload Rooted: link in bio.\n\n#mothersday #faith #christianliving #christian #rootedapp",
    "caption_tiktok": "We believe: Faith was never meant to be a Sunday event.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"They are new every morning: great is thy faithfulness.\" Lamentations 3:23 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #mothersday #christianmom #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Faith was never meant to be a Sunday event.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"They are new every morning: great is thy faithfulness.\" Lamentations 3:23 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#mothersday #faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Faith was never meant to be a Sunday event.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"They are new every morning: great is thy faithfulness.\" Lamentations 3:23 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#mothersday #faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-05-11",
@@ -6763,19 +6799,19 @@
    "original_date": "2027-05-17",
    "pillar": "We Believe",
    "hook": "You can come back to God on any day of the week.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-17/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-17/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-17/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-17/believe-reel.mp4"
      }
     ]
    },
@@ -6785,7 +6821,13 @@
    "caption_base": "We believe: You can come back to God on any day of the week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Draw nigh to God, and he will draw nigh to you.\" James 4:8 (KJV)",
    "caption": "We believe: You can come back to God on any day of the week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Draw nigh to God, and he will draw nigh to you.\" James 4:8 (KJV)\n\nDownload Rooted: link in bio.\n\n#pentecost #faith #christianliving #christian #rootedapp",
    "caption_tiktok": "We believe: You can come back to God on any day of the week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Draw nigh to God, and he will draw nigh to you.\" James 4:8 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #pentecost #holyspirit #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: You can come back to God on any day of the week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Draw nigh to God, and he will draw nigh to you.\" James 4:8 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#pentecost #faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: You can come back to God on any day of the week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Draw nigh to God, and he will draw nigh to you.\" James 4:8 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#pentecost #faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-17/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-05-18",
@@ -7063,19 +7105,19 @@
    "original_date": "2027-05-24",
    "pillar": "We Believe",
    "hook": "Deep roots grow in the ordinary days.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/believe-reel.mp4"
      }
     ]
    },
@@ -7085,7 +7127,13 @@
    "caption_base": "We believe: Deep roots grow in the ordinary days.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Rooted and built up in him, and stablished in the faith,\" Colossians 2:7 (KJV)",
    "caption": "We believe: Deep roots grow in the ordinary days.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Rooted and built up in him, and stablished in the faith,\" Colossians 2:7 (KJV)\n\nDownload Rooted: link in bio.\n\n#faith #christianliving #christian #jesus #rootedapp",
    "caption_tiktok": "We believe: Deep roots grow in the ordinary days.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Rooted and built up in him, and stablished in the faith,\" Colossians 2:7 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Deep roots grow in the ordinary days.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Rooted and built up in him, and stablished in the faith,\" Colossians 2:7 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Deep roots grow in the ordinary days.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"Rooted and built up in him, and stablished in the faith,\" Colossians 2:7 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   },
   {
    "original_date": "2027-05-25",
@@ -7343,19 +7391,19 @@
    "original_date": "2027-05-31",
    "pillar": "We Believe",
    "hook": "Your walk with God deserves more than one good hour a week.",
-   "kind": "graphic",
+   "kind": "video",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-31/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-31/believe-reel.mp4"
      }
     ]
    },
    "tiktok": {
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-31/believe.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-31/believe-reel.mp4"
      }
     ]
    },
@@ -7365,7 +7413,13 @@
    "caption_base": "We believe: Your walk with God deserves more than one good hour a week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"But his delight is in the law of the LORD; and in his law doth he meditate day and night.\" Psalm 1:2 (KJV)",
    "caption": "We believe: Your walk with God deserves more than one good hour a week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"But his delight is in the law of the LORD; and in his law doth he meditate day and night.\" Psalm 1:2 (KJV)\n\nDownload Rooted: link in bio.\n\n#memorialday #faith #christianliving #christian #rootedapp",
    "caption_tiktok": "We believe: Your walk with God deserves more than one good hour a week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"But his delight is in the law of the LORD; and in his law doth he meditate day and night.\" Psalm 1:2 (KJV)\n\nDownload Rooted: link in bio.\n\n#christiantiktok #fyp #foryou #memorialday #faith #christianliving #christian #rootedapp",
-   "caption_facebook": "We believe: Your walk with God deserves more than one good hour a week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"But his delight is in the law of the LORD; and in his law doth he meditate day and night.\" Psalm 1:2 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#memorialday #faith #christianliving #christian #rootedapp"
+   "caption_facebook": "We believe: Your walk with God deserves more than one good hour a week.\n\nThis is why Rooted exists. Do you agree? Tell us in the comments.\n\n\"But his delight is in the law of the LORD; and in his law doth he meditate day and night.\" Psalm 1:2 (KJV)\n\nGet Rooted: https://rootedapp.plexodev.com/go/facebook-bio\nFollow Rooted: https://www.facebook.com/stay.rootedapp\n\n#memorialday #faith #christianliving #christian #rootedapp",
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-31/believe.jpg"
+    }
+   ],
+   "was_graphic": true
   }
  ]
 }
