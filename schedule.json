@@ -1,5 +1,5 @@
 {
- "note": "Rooted daily posts Dec 1, 2026 to May 31, 2027. Times are America/Chicago. Buffer is the source of truth for what is queued. Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels stay image carousels on Instagram, and post as slideshow videos with a song on TikTok and Facebook (facebook field). Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels stay image carousels on Instagram, and post as slideshow videos with a song on TikTok and Facebook (facebook field).",
+ "note": "Rooted daily posts Dec 1, 2026 to May 31, 2027. Times are America/Chicago. Buffer is the source of truth for what is queued. Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels post as slideshow videos with a song on Instagram, TikTok and Facebook. Songs: graphics post as Reels with an original Rooted song (photo_assets keeps the image); carousels post as slideshow videos with a song on Instagram, TikTok and Facebook.",
  "posts": [
   {
    "original_date": "2026-11-30",
@@ -269,28 +269,10 @@
    "hook": "5 things to do with Sunday's sermon before Wednesday",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slides.mp4"
      }
     ]
    },
@@ -315,7 +297,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-07/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2026-12-08",
@@ -323,28 +328,10 @@
    "hook": "5 Old Testament verses that point to Christmas.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slides.mp4"
      }
     ]
    },
@@ -369,7 +356,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-08/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2026-12-09",
@@ -603,28 +613,10 @@
    "hook": "The 5 names of Jesus in Isaiah 9:6",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slides.mp4"
      }
     ]
    },
@@ -649,7 +641,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-15/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2026-12-16",
@@ -821,28 +836,10 @@
    "hook": "Christmas sermons fade by New Year. Keep this one.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slides.mp4"
      }
     ]
    },
@@ -867,7 +864,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-21/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2026-12-21",
@@ -909,28 +929,10 @@
    "hook": "The wise men: what the Bible actually says",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slides.mp4"
      }
     ]
    },
@@ -955,7 +957,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-22/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2026-12-23",
@@ -1201,28 +1226,10 @@
    "hook": "How to actually finish reading the Bible next year.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slides.mp4"
      }
     ]
    },
@@ -1247,7 +1254,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2026-12-29/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2026-12-30",
@@ -1419,28 +1449,10 @@
    "hook": "How to take sermon notes you'll actually reread",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slides.mp4"
      }
     ]
    },
@@ -1465,7 +1477,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-04/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-01-04",
@@ -1767,28 +1802,10 @@
    "hook": "How to read a Psalm",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slides.mp4"
      }
     ]
    },
@@ -1813,7 +1830,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-12/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-01-13",
@@ -1985,28 +2025,10 @@
    "hook": "5 questions to ask after every sermon",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slides.mp4"
      }
     ]
    },
@@ -2031,7 +2053,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-18/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-01-18",
@@ -2333,28 +2378,10 @@
    "hook": "The Lord's Prayer, line by line",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slides.mp4"
      }
     ]
    },
@@ -2379,7 +2406,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-01-26/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-01-27",
@@ -2517,31 +2567,10 @@
    "hook": "How to actually apply Sunday's sermon on Monday.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-07.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-08.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slides.mp4"
      }
     ]
    },
@@ -2566,7 +2595,33 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-07.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-08.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-02-01",
@@ -2574,31 +2629,10 @@
    "hook": "Turn one sermon into 5 days of devotion",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-07.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-08.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slides.mp4"
      }
     ]
    },
@@ -2623,7 +2657,33 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-07.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-01/slide-08.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-02-01",
@@ -2665,28 +2725,10 @@
    "hook": "5 verses for when you're anxious.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slides.mp4"
      }
     ]
    },
@@ -2711,7 +2753,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-02/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-02-03",
@@ -3137,28 +3202,10 @@
    "hook": "How to listen well this Lent",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slides.mp4"
      }
     ]
    },
@@ -3183,7 +3230,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-15/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-02-15",
@@ -3225,28 +3295,10 @@
    "hook": "Fasting in the Bible: 5 things to know",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slides.mp4"
      }
     ]
    },
@@ -3271,7 +3323,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-16/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-02-17",
@@ -3279,31 +3354,10 @@
    "hook": "40 journaling prompts for Lent. Here are the first 6.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-07.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-08.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slides.mp4"
      }
     ]
    },
@@ -3328,7 +3382,33 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-07.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-02-17/slide-08.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-02-18",
@@ -3726,28 +3806,10 @@
    "hook": "Small group leaders: use Sunday's sermon for Wednesday's group",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slides.mp4"
      }
     ]
    },
@@ -3772,7 +3834,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-01/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-03-01",
@@ -4266,28 +4351,10 @@
    "hook": "When the sermon stepped on your toes",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slides.mp4"
      }
     ]
    },
@@ -4312,7 +4379,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-15/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-03-15",
@@ -4614,31 +4704,10 @@
    "hook": "Holy Week, day by day.",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-07.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-08.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slides.mp4"
      }
     ]
    },
@@ -4663,7 +4732,33 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-07.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-23/slide-08.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-03-24",
@@ -4829,28 +4924,10 @@
    "hook": "Easter Sunday is over. Now what?",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slides.mp4"
      }
     ]
    },
@@ -4875,7 +4952,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-03-29/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-03-29",
@@ -5363,28 +5463,10 @@
    "hook": "Missed church? How to catch up on the sermon",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slides.mp4"
      }
     ]
    },
@@ -5409,7 +5491,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-12/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-04-12",
@@ -5915,28 +6020,10 @@
    "hook": "How to study the verses your pastor mentioned",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slides.mp4"
      }
     ]
    },
@@ -5961,7 +6048,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-26/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-04-26",
@@ -6003,28 +6113,10 @@
    "hook": "The fruit of the Spirit, one by one",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slides.mp4"
      }
     ]
    },
@@ -6049,7 +6141,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-04-27/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-04-28",
@@ -6487,28 +6602,10 @@
    "hook": "Talk about Sunday's sermon at the dinner table",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slides.mp4"
      }
     ]
    },
@@ -6533,7 +6630,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-10/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-05-10",
@@ -6835,28 +6955,10 @@
    "hook": "Pentecost was a feast before it was the Spirit's arrival",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slides.mp4"
      }
     ]
    },
@@ -6881,7 +6983,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-18/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-05-19",
@@ -7053,28 +7178,10 @@
    "hook": "Why you should save your sermons",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slides.mp4"
      }
     ]
    },
@@ -7099,7 +7206,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-24/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-05-24",
@@ -7141,28 +7271,10 @@
    "hook": "The armor of God, piece by piece",
    "kind": "carousel",
    "instagram": {
-    "type": "post",
+    "type": "reel",
     "assets": [
      {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-01.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-02.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-03.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-04.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-05.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-06.jpg"
-     },
-     {
-      "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-07.jpg"
+      "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slides.mp4"
      }
     ]
    },
@@ -7187,7 +7299,30 @@
       "video": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slides.mp4"
      }
     ]
-   }
+   },
+   "photo_assets": [
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-01.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-02.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-03.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-04.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-05.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-06.jpg"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/kwesiphredy/rooted-social-media/main/2027-05-25/slide-07.jpg"
+    }
+   ]
   },
   {
    "original_date": "2027-05-26",
